@@ -1499,6 +1499,7 @@ a {
 
 .snippet-body pre {
     background: #0d1117 !important;
+    color: #c9d1d9;
     border-radius: var(--radius);
     padding: 14px;
     overflow-x: auto;
@@ -1507,7 +1508,10 @@ a {
 
 .snippet-body pre code {
     background: transparent !important;
+    /* Diff fragments have no .hljs wrapper, so set the base text color here. */
+    color: #c9d1d9;
     font-size: 13px;
+    line-height: 1.6;
     font-family: 'Courier New', monospace;
 }
 
